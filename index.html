@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Gestión de Eventos - ESCOM IPN</title>
+    
+    <!-- Google Fonts - Open Sans -->
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    
+    <!-- CSS del proyecto original -->
+    <link rel="stylesheet" href="assets/css/styles.css">
+    
+    <!-- CSS del header/footer gobierno -->
+    <link rel="stylesheet" href="assets/css/gobierno.css">
+</head>
+<body>
+    <!-- ========== 1. BARRA GOBIERNO ========== -->
+    <div class="barra-gob">
+        <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center text-center text-md-start gap-2">
+            <a href="https://www.gob.mx" class="logo-gob" target="_blank">
+                <img src="https://framework-gb.cdn.gob.mx/landing/img/logoheader.svg" alt="Gobierno de México">
+            </a>
+            <div class="enlaces-gob">
+                <a href="https://www.gob.mx/tramites" target="_blank">Trámites</a>
+                <a href="https://www.gob.mx/gobierno" target="_blank">Gobierno</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 2. SECCIÓN BLANCA CON LOGOS ========== -->
+    <div class="header-logos">
+        <div class="container d-flex flex-column flex-md-row justify-content-start align-items-center gap-3 gap-md-4 text-center">
+            <div class="logo-educacion">
+                <img src="https://www.ipn.mx/assets/files/main/img/template/header/pleca-educacion.svg" alt="Secretaría de Educación Pública" class="img-fluid">
+            </div>
+            <div class="logo-ipn">
+                <img src="https://www.ipn.mx/assets/files/main/img/template/header/logo-ipn-horizontal.svg" alt="Instituto Politécnico Nacional" class="img-fluid">
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== 3. MENÚ DE NAVEGACIÓN ========== -->
+    <nav class="navbar navbar-expand-lg nav-principal">
+        <div class="container">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navPrincipal">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/login.html">Iniciar Sesión</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/registro_estudiante.html">Registro Estudiante</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="auth/registro_organizador.html">Registro Organizador</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero-escom">
+        <div class="container">
+            <h1 class="display-6 fw-bold">Sistema de Gestión de Eventos</h1>
+            <p class="lead">Bienvenido al portal de eventos de ESCOM</p>
+        </div>
+    </section>
+
+    <section class="hero-car">
+            <div class="container">
+                <h3 class="display-8 fw-bold">Eventos próximos</h3>
+                <p class="lead">Explora y participa en los eventos organizados para nuestra comunidad</p>
+            </div>
+        </section>
+
+        <!-- ========== CARRUSEL DE EVENTOS ========== -->
+    <section class="seccion-eventos">
+
+        <div id="carouselEventos" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner" id="carouselEventosInner">
+                <!-- JS inyecta los slides aquí -->
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#carouselEventos" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#carouselEventos" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </section>
+
+<!-- ========== CONTENIDO PRINCIPAL ========== -->
+    <main class=" fondo-pattern">
+        
+        <div class="container">
+            <!-- Sección: Registro -->
+            <section class="seccion-eventos">
+                <h2 class="titulo-seccion">¿Nuevo en el sistema?</h2>
+                <div style="background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); text-align: center;">
+                    <p style="font-size: 1.1em; margin-bottom: 20px;">Crea tu cuenta para comenzar a participar en eventos</p>
+                    <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;">
+                        <a href="auth/registro_estudiante.html" class="btn-hero">
+                            <i class="bi bi-person-badge"></i> Registro de Estudiante
+                        </a>
+                        <a href="auth/registro_organizador.html" class="btn-hero" style="background: var(--color-primario);">
+                            <i class="bi bi-building-fill"></i> Registro de Organización
+                        </a>
+                    </div>
+                    <p style="margin-top: 20px;">
+                        ¿Ya tienes cuenta? <a href="auth/login.html" style="color: #006633; font-weight: bold;">Inicia Sesión</a>
+                    </p>
+                </div>
+            </section>
+
+            <!-- Sección: Sobre el Sistema -->
+            <section class="seccion-eventos">
+                <h2 class="titulo-seccion">Sobre el Sistema</h2>
+                <div class="dashboard-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+                    <div class="dashboard-card">
+                        <div style="font-size: 3em;"><i class="bi bi-calendar3 pcolor"></i></div>
+                        <h3>Eventos Variados</h3>
+                        <p>Talleres, conferencias, seminarios y más actividades académicas</p>
+                    </div>
+                    <div class="dashboard-card">
+                        <div style="font-size: 3em;"><i class="bi bi-clipboard2-check-fill pcolor"></i></div>
+                        <h3>Inscripción Fácil</h3>
+                        <p>Regístrate en eventos con un solo clic</p>
+                    </div>
+                    <div class="dashboard-card">
+                        <div style="font-size: 3em;"><i class="bi bi-bell-fill pcolor"></i></div>
+                        <h3>Notificaciones</h3>
+                        <p>Recibe recordatorios de tus eventos próximos</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <!-- ========== FOOTER GOBIERNO ========== -->
+    <footer class="footer-gob">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <div class="footer-logo">
+                        <img src="https://framework-gb.cdn.gob.mx/landing/img/logoheader.svg" alt="Gobierno de México">
+                    </div>
+                    <p>Sistema de Gestión de Eventos<br>ESCOM - IPN</p>
+                    <div class="social-icons">
+                        <a href="#" title="Facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" title="Twitter"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#" title="Instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" title="YouTube"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h5>Enlaces</h5>
+                    <ul>
+                        <li><a href="https://www.gob.mx/tramites" target="_blank">Trámites</a></li>
+                        <li><a href="https://www.gob.mx/gobierno" target="_blank">Gobierno</a></li>
+                        <li><a href="https://www.gob.mx/busqueda" target="_blank">Búsqueda</a></li>
+                        <li><a href="https://datos.gob.mx" target="_blank">Datos Abiertos</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h5>¿Qué es gob.mx?</h5>
+                    <p>Es el portal único de trámites, información y participación ciudadana.</p>
+                    <a href="https://www.gob.mx/que-es-gobmx" target="_blank">Conoce más sobre gob.mx</a>
+                </div>
+                
+                <div class="col-lg-3 col-md-6 footer-section">
+                    <h5>Contacto</h5>
+                    <ul>
+                        <li><a href="https://www.gob.mx/atencion-ciudadana" target="_blank">Atención ciudadana</a></li>
+                        <li><a href="https://sidec.buengobierno.gob.mx" target="_blank">Quejas y denuncias</a></li>
+                        <li><a href="#">Aviso de privacidad</a></li>
+                    </ul>
+                    <p class="mt-3">
+                        <i class="bi bi-telephone"></i> 55 5729 6000<br>
+                        <i class="bi bi-envelope"></i> eventos@escom.ipn.mx
+                    </p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p class="mb-0">
+                    &copy; 2026 Gobierno de México | Instituto Politécnico Nacional | ESCOM
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Scripts -->
+     <script>
+      window.ES_PUBLIC = true;
+    </script>
+
+    <script src="assets/js/main.js"></script>
+
+</body>
+</html>
